@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ракурс — мультимедійний проєкт Олександри Лук'янової</title>
+  <meta name="description" content="Інфографіка, аналітика, репортаж та інтерв'ю: як українські вчителі працюють під сиренами, що бачать покупці в цінниках і як актор з України будує свій шлях у Варшаві.">
+  <meta name="author" content="Олександра Лук'янова">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ракурс — мультимедійний проєкт">
+  <meta property="og:description" content="Чотири жанри — чотири погляди на життя в нових реаліях.">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="theme-color" content="#0a1a3a">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%232563eb'/><stop offset='1' stop-color='%2310b981'/></linearGradient></defs><rect width='64' height='64' rx='16' fill='url(%23g)'/><text x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='white'>Р</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Lora:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span></span></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav" id="top">
+    <div class="nav__inner container">
+      <a class="logo" href="#top" aria-label="Ракурс — на початок">
+        <span class="logo__mark">Р</span>
+        <span class="logo__words">
+          <span class="logo__text">Ракурс</span>
+          <span class="logo__author">Олександра Лук'янова</span>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="Рубрики">
+        <a href="#infographic" data-rubric="info">Інфографіка</a>
+        <a href="#analytics" data-rubric="analytics">Аналітика</a>
+        <a href="#reportage" data-rubric="report">Репортаж</a>
+        <a href="#interview" data-rubric="interview">Інтерв'ю</a>
+      </nav>
+      <button class="nav__burger" aria-label="Меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <span class="blob blob--1"></span>
+        <span class="blob blob--2"></span>
+        <span class="blob blob--3"></span>
+        <span class="hero__grid"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <p class="eyebrow eyebrow--light reveal">Авторський мультимедійний проєкт Олександри Лук'янової · 2026</p>
+        <h1 class="hero__title reveal">Життя <span class="grad-text">під іншим кутом</span></h1>
+        <p class="hero__lead reveal">Чотири жанри — чотири погляди на те, як люди живуть, працюють і будують себе в нових реаліях: від учителів, які ведуть уроки під сирени, до покупців біля цінників і актора, що починає з нуля у Варшаві.</p>
+
+        <div class="hero__cards">
+          <a class="hcard hcard--info reveal" href="#infographic">
+            <span class="hcard__tag">Інфографіка</span>
+            <span class="hcard__title">Хто навчає українських школярів</span>
+            <span class="hcard__meta">373 488 учителів у цифрах</span>
+            <span class="hcard__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="hcard hcard--analytics reveal" href="#analytics">
+            <span class="hcard__tag">Аналітична стаття</span>
+            <span class="hcard__title">Урок під звуки сирен</span>
+            <span class="hcard__meta">7 хв читання</span>
+            <span class="hcard__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="hcard hcard--report reveal" href="#reportage">
+            <span class="hcard__tag">Репортаж</span>
+            <span class="hcard__title">Ціна на життя</span>
+            <span class="hcard__meta">4 хв читання</span>
+            <span class="hcard__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="hcard hcard--interview reveal" href="#interview">
+            <span class="hcard__tag">Інтерв'ю</span>
+            <span class="hcard__title">Макс Хвесик: шлях у Варшаві</span>
+            <span class="hcard__meta">Відео · YouTube</span>
+            <span class="hcard__arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ INFOGRAPHIC ============ -->
+    <section class="section section--info" id="infographic" aria-labelledby="info-title">
+      <div class="container">
+        <header class="art-head reveal">
+          <span class="rubric rubric--info">Інфографіка</span>
+          <h2 class="art-head__title" id="info-title">Хто навчає українських школярів</h2>
+          <p class="art-head__lead">Скільки вчителів працює в школах України, де саме і в яких закладах. Дані на початок 2025/26 навчального року.</p>
+          <div class="byline">
+            <span>Олександра Лук'янова</span><span class="dot"></span><span>Заклади загальної середньої освіти</span>
+          </div>
+        </header>
+
+        <div class="stat-hero reveal">
+          <div class="stat-hero__num"><span class="countup" data-to="373488">373 488</span></div>
+          <p class="stat-hero__label">учителів працюють у закладах загальної середньої освіти України, враховуючи сумісників</p>
+          <div class="stat-hero__chips">
+            <div class="chip"><b>96,6%</b><span>у державних і комунальних школах</span></div>
+            <div class="chip"><b>56,6%</b><span>у ліцеях з початковою школою та гімназією</span></div>
+            <div class="chip"><b>17,6%</b><span>частка приватних шкіл у Києві — найвища в країні</span></div>
+          </div>
+        </div>
+
+        <div class="chart-grid">
+          <figure class="card chart reveal">
+            <figcaption>
+              <h3>Майже всі вчителі працюють у державних і комунальних школах</h3>
+              <p>Розподіл за формою власності закладу</p>
+            </figcaption>
+            <div class="split" data-chart="ownership"></div>
+          </figure>
+
+          <figure class="card chart reveal">
+            <figcaption>
+              <h3>Приватна освіта помітна лише в Києві</h3>
+              <p>Частка вчителів приватних закладів у загальній кількості, найвищі значення</p>
+            </figcaption>
+            <div class="bars bars--green" data-chart="private"></div>
+          </figure>
+
+          <figure class="card chart chart--wide reveal">
+            <figcaption>
+              <h3>Кожен другий учитель працює в ліцеї з початковою школою та гімназією</h3>
+              <p>Частка вчителів за типом закладу (лише типи, для яких є дані)</p>
+            </figcaption>
+            <div class="bars" data-chart="types"></div>
+            <p class="chart__note">Підписи праворуч показують частку від 373 488 учителів. Типи без даних у таблиці (спеціальні, санаторні школи та інші) не показано.</p>
+          </figure>
+
+          <figure class="card chart chart--wide reveal" id="regions-chart">
+            <figcaption>
+              <h3>Найбільше вчителів — у Львівській області, Києві та Дніпропетровській області</h3>
+              <p>Учителі за областями та формою власності</p>
+            </figcaption>
+            <div class="chart__toolbar">
+              <div class="legend">
+                <span><i class="sw sw--blue"></i>Державні і комунальні</span>
+                <span><i class="sw sw--green"></i>Приватні</span>
+              </div>
+              <div class="seg" role="group" aria-label="Сортування">
+                <button class="is-active" data-sort="total">За кількістю</button>
+                <button data-sort="priv">За часткою приватних</button>
+              </div>
+            </div>
+            <div class="regions" data-chart="regions"></div>
+            <p class="chart__note">Остання колонка показує частку вчителів приватних шкіл у кожній області. Наведіть курсор або торкніться рядка, щоб побачити деталі.</p>
+          </figure>
+        </div>
+
+        <p class="source reveal"><b>Джерело:</b> Державна служба статистики України (набір даних «Освітні заклади»), за даними Міністерства освіти і науки України. Дані на початок навчального року, 2025. Національні показники наведено без урахування тимчасово окупованих територій та частини територій, де ведуться (велися) бойові дії. Набір містить 22 області й Київ; сума за ними становить 365 905 учителів, решта до національного підсумку припадає на регіони, яких у файлі немає.</p>
+      </div>
+    </section>
+
+    <!-- ============ ANALYTICS ============ -->
+    <section class="section section--analytics" id="analytics" aria-labelledby="analytics-title">
+      <div class="container">
+        <header class="art-head art-head--center reveal">
+          <span class="rubric rubric--analytics">Аналітична стаття</span>
+          <h2 class="art-head__title" id="analytics-title">Урок під звуки сирен: як українські вчителі працюють у воєнний час</h2>
+          <p class="art-head__lead">Понад 373 тисячі вчителів щодня заходять до класів, які давно стали лінією фронту другого порядку: уроки переривають сирени, парти переїжджають в укриття, а підручники згоряють разом зі складами. Українська школа працює всупереч усьому — і тримається насамперед на людях, які стоять біля дошки.</p>
+          <div class="byline">
+            <span>Олександра Лук'янова</span><span class="dot"></span><span>7 хв читання</span>
+          </div>
+        </header>
+
+        <div class="article-layout">
+          <aside class="toc reveal" aria-label="Зміст статті">
+            <p class="toc__title">Зміст</p>
+            <ol>
+              <li><a href="#a-who">Хто стоїть біля дошки</a></li>
+              <li><a href="#a-map">Нерівна карта</a></li>
+              <li><a href="#a-siren">Школа з сиреною</a></li>
+              <li><a href="#a-shelter">Укриття замість класу</a></li>
+              <li><a href="#a-cost">Ціна для вчителя</a></li>
+              <li><a href="#a-end">Замість висновку</a></li>
+            </ol>
+            <div class="share" data-share="#analytics" data-title="Урок під звуки сирен: як українські вчителі працюють у воєнний час"></div>
+          </aside>
+
+          <article class="prose">
+            <h3 id="a-who">Хто стоїть біля дошки</h3>
+
+            <figure class="card chart chart--inline">
+              <div class="mini-stat"><span class="mini-stat__num">373 488</span><span class="mini-stat__txt">учителів у закладах загальної середньої освіти на початок 2025/26 н. р.</span></div>
+              <div class="split" data-chart="ownership"></div>
+            </figure>
+
+            <p>Наведена статистика демонструє, наскільки відповідальність за організацію навчання в умовах війни зосереджена саме на державній і комунальній освітній системі. Саме вона забезпечує безперервність навчання для переважної більшості українських школярів, попри постійні безпекові загрози, пошкодження закладів освіти та нерівномірне забезпечення укриттями.</p>
+            <p>Водночас навантаження на вчителів не обмежується безпосередньо освітнім процесом. Під час повітряних тривог педагог стає відповідальним не лише за проведення уроку, а й за безпеку дітей, організацію евакуації, супровід до укриття та підтримання дисципліни в умовах стресу. Особливо складною ця робота є в закладах, де навчаються діти різного віку: потреби першокласника та старшокласника під час небезпеки суттєво відрізняються.</p>
+            <p>Таким чином, за статистикою про кількість педагогів стоїть значно ширше питання — спроможність української шкільної системи працювати в умовах тривалої війни. Ідеться не лише про збереження кадрового потенціалу чи продовження навчання, а й про створення умов, у яких учитель може одночасно виконувати освітню функцію та гарантувати максимально можливий рівень безпеки учнів.</p>
+
+            <h3 id="a-map">Нерівна карта</h3>
+
+            <figure class="card chart chart--inline">
+              <figcaption>
+                <h4>Учителі за областями</h4>
+                <p>Державні і комунальні <i class="sw sw--blue"></i> та приватні <i class="sw sw--green"></i> заклади</p>
+              </figcaption>
+              <div class="regions regions--compact" data-chart="regions" data-limit="8"></div>
+              <button class="link-btn" data-expand>Показати всі області ↓</button>
+            </figure>
+
+            <p>Цифри самі по собі не пояснюють причин різниці — вона залежить і від кількості населення, і від міграції, і від закриття шкіл. Але вони показують, що вчителі працюють у дуже різних реальностях: у Львові тривога — це частина розкладу, а на Херсонщині чи Сумщині — щоденна небезпека, поруч із якою школа мусить існувати.</p>
+            <p>Приватна освіта помітна фактично лише в столиці. У більшості областей частка приватних закладів не перевищує 2%. Для решти країни вибір простий: або державна школа, або жодної.</p>
+
+            <h3 id="a-siren">Школа з сиреною</h3>
+            <p>Новий навчальний рік 2026/27 розпочався 1 вересня з тривог. За даними правозахисної організації Human Rights Watch, у Києві сирени <a href="https://hrw.org/news/2026/09/08/russian-attacks-disrupt-new-school-year-in-ukraine" target="_blank" rel="noopener">лунали до 10 разів на день</a>, а деякі тривоги тривали понад п’ять годин. У першокласників і четвертокласників зривалися цілі уроки.</p>
+            <p>Укриття ж рідко схожі на клас. Батьки скаржаться на шум, діти погано чують учителя, перерв майже немає, а частину програми доводиться віддавати на домашнє завдання. Учитель мусить за лічені хвилини перебудувати урок: скоротити пояснення, перенести практичну частину, переключитися на усну роботу.</p>
+
+            <p>МОН 14 вересня 2026 року оприлюднило <a href="https://www.kmu.gov.ua/news/yak-shkolam-orhanizovuvaty-navchannia-pid-chas-povitrianykh-tryvoh-metodychni-rekomendatsii-mon" target="_blank" rel="noopener">методичні рекомендації</a>. Тривога сама по собі не зупиняє навчання: якщо укриття безпечне й облаштоване, урок можна продовжити. Якщо ж тривоги стають систематичними — <a href="https://www.kmu.gov.ua/news/yak-shkolam-orhanizovuvaty-navchannia-pid-chas-povitrianykh-tryvoh-metodychni-rekomendatsii-mon" target="_blank" rel="noopener">понад дві години сумарно впродовж кількох днів поспіль</a>, — школі радять перейти на заздалегідь підготовлену модель навчання в укритті або на дистанційну.</p>
+
+            <h3 id="a-shelter">Укриття замість класу</h3>
+
+            <div class="duo">
+              <figure class="card chart chart--inline">
+                <figcaption>
+                  <h4>Найбільше зруйнованих шкіл</h4>
+                  <p>Кількість закладів за областями</p>
+                </figcaption>
+                <div class="bars bars--rose bars--abs" data-chart="destroyed"></div>
+              </figure>
+              <figure class="card chart chart--inline">
+                <figcaption>
+                  <h4>Найбільше пошкоджених шкіл</h4>
+                  <p>Кількість закладів за областями</p>
+                </figcaption>
+                <div class="bars bars--amber bars--abs" data-chart="damaged"></div>
+              </figure>
+            </div>
+
+            <p>Карта втрат має чіткий центр ваги. Повністю зруйновані будівлі зосереджені у прифронтових і прикордонних областях: на Харківщині, Донеччині, Херсонщині та Сумщині. Там школа нерідко перестає бути місцем, куди можна повернутися. Діти й учителі переходять на дистанційне навчання.</p>
+            <p>Водночас діаграми руйнують уявлення про «безпечний тил». Пошкоджені школи є і в столиці, і на Дніпропетровщині, і на Одещині, і навіть на заході країни: у Львівській, Волинській, Рівненській та Івано-Франківській областях. Серед усіх областей без жодного зафіксованого випадку лишається лише Закарпаття.</p>
+            <p>Руйнування будівель вимірюється цифрами, а те, що навчання триває попри все, цифрами виміряти важче. Воно тримається на вчителях, які щодня перетворюють підвал на клас.</p>
+
+            <h3 id="a-cost">Ціна для вчителя</h3>
+            <p>Відома сучасна ціна цих умов — професійне вигорання. Свіжих загальнонаціональних цифр ми тут не наводимо, тому опираємося на дослідження Gradus Research для фонду GoGlobal, що проводилося всередині першого року повномасштабного вторгнення (у листопаді–грудні 2022 року).</p>
+
+            <div class="kpis">
+              <div class="kpi"><span class="kpi__num"><span class="countup" data-to="54">54</span>%</span><span class="kpi__txt">опитаних освітян мали ознаки вигорання</span></div>
+              <div class="kpi"><span class="kpi__num"><span class="countup" data-to="80">80</span>%</span><span class="kpi__txt">відзначили, що їхнє навантаження зросло</span></div>
+              <div class="kpi"><span class="kpi__num"><span class="countup" data-to="85">85</span>%</span><span class="kpi__txt">не змогли провести повноцінні уроки через тривоги й відключення світла</span></div>
+            </div>
+            <p class="kpis__src">Дані: <a href="https://suspilne.media/367726-54-ukrainskih-osvitan-maut-oznaki-profesijnogo-vigoranna-sociologi/" target="_blank" rel="noopener">Gradus Research для GoGlobal</a>, листопад–грудень 2022.</p>
+
+            <p>Тоді <a href="https://suspilne.media/367726-54-ukrainskih-osvitan-maut-oznaki-profesijnogo-vigoranna-sociologi/" target="_blank" rel="noopener">54% опитаних освітян</a> мали ознаки вигорання, 80% відзначили, що їхнє навантаження зросло, а 85% не змогли провести повноцінні уроки через тривоги й відключення світла.</p>
+            <p>Останній навчальний рік додав до цього ще й зимові удари по енергетиці: у 2025–2026 роках тривалі відключення світла й тепла, за даними HRW, призвели до закриття багатьох шкіл. Для вчителя це означає постійну готовність перенести уроки на дистанцію, підготувати матеріали для онлайну й офлайну і тримати клас спокійним, коли сирена вже виє.</p>
+
+            <h3 id="a-end">Замість висновку</h3>
+            <p class="conclusion">За сухими цифрами — <b>373 488 людей</b>. За ними — педагоги, які щодня тримають школу на собі: рахують хвилини тривоги, складають по два плани на урок, учать дітей у вузьких укриттях і не мають права показати, що самі втомилися. Школа в Україні досі працює — і насамперед завдяки їм.</p>
+
+            <div class="sources">
+              <p class="sources__title">Джерела</p>
+              <ul>
+                <li>Інфографіка <a href="#infographic">«Хто навчає українських школярів»</a> (початок 2025/26 н. р.) на основі даних Державної служби статистики України («Освітні заклади»), за даними МОН та Держстату.</li>
+                <li>Human Rights Watch: <a href="https://hrw.org/news/2026/09/08/russian-attacks-disrupt-new-school-year-in-ukraine" target="_blank" rel="noopener">Russian Attacks Disrupt New School Year in Ukraine</a>, 8 вересня 2026.</li>
+                <li>Уряд України: <a href="https://www.kmu.gov.ua/news/yak-shkolam-orhanizovuvaty-navchannia-pid-chas-povitrianykh-tryvoh-metodychni-rekomendatsii-mon" target="_blank" rel="noopener">Як школам організовувати навчання під час повітряних тривог — методичні рекомендації МОН</a>, 14 вересня 2026.</li>
+                <li>Суспільне: <a href="https://suspilne.media/367726-54-ukrainskih-osvitan-maut-oznaki-profesijnogo-vigoranna-sociologi/" target="_blank" rel="noopener">54% українських освітян мають ознаки професійного вигорання</a>, 27 січня 2023 (дослідження Gradus Research для GoGlobal, листопад–грудень 2022).</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ REPORTAGE ============ -->
+    <section class="section section--report" id="reportage" aria-labelledby="report-title">
+      <div class="report-cover">
+        <div class="report-cover__bg" aria-hidden="true">
+          <span class="blob blob--g1"></span><span class="blob blob--g2"></span>
+          <span class="report-cover__clock">18:00</span>
+        </div>
+        <div class="container">
+          <header class="art-head art-head--light reveal">
+            <span class="rubric rubric--report">Репортаж</span>
+            <h2 class="art-head__title" id="report-title">Ціна на життя</h2>
+            <p class="art-head__lead">Шоста вечора, супермаркет у Польщі. Усі дивляться на одне й те саме — на цінники, але бачать у них зовсім різне.</p>
+            <div class="byline">
+              <span>Олександра Лук'янова</span><span class="dot"></span><span>4 хв читання</span>
+            </div>
+          </header>
+        </div>
+      </div>
+
+      <div class="container">
+        <article class="prose prose--narrow prose--report">
+          <p class="dropcap">О 18:00 у супермаркеті не буває вільного візка. Годинник над входом показує шосту, і саме тоді місто повертається з роботи просто сюди. Чому ця сцена цікава? Бо тут усі дивляться на одне й те саме — на цінники, але бачать у них зовсім різне.</p>
+
+          <div class="scene"><span class="scene__n">01</span><span class="scene__t">Робітники</span></div>
+          <p>Першими я помітила чоловіків у робочих куртках. Судячи з пилу на штанях і втомлених облич, вони щойно повернулися з будови — така робота користується попитом серед простих людей у Польщі. Кошики в них прості й конкретні: хліб, ковбаса, консерви, вода. До цінників вони, схоже, майже не придивляються: беруть знайоме одразу, бо знають, скільки це коштує. Для них ціна — не новина.</p>
+
+          <div class="scene"><span class="scene__n">02</span><span class="scene__t">Мама з донькою</span></div>
+          <p>Біля молочного відділу розгортається інша сцена. Дитина, схоже, шкільного віку, прорвалася між візками, і мама біжить за нею з порожнім кошиком, намагаючись упіймати. Дівчинка сміється, а мама вже ледь тримається на ногах. Думаю, вона забрала дитину зі школи й зайшла «на п’ять хвилин». Для мами це виснажлива прогулянка, адже в голові вона тримає безліч справ, які треба робити паралельно. Цінники для неї, схоже, друге питання: вона хапає те, що потрібно на вечерю, і лише на касі подивиться на суму.</p>
+
+          <blockquote class="pull pull--green">Тут усі дивляться на одне й те саме — на цінники, але бачать у них зовсім різне.</blockquote>
+
+          <div class="scene"><span class="scene__n">03</span><span class="scene__t">Молода пара</span></div>
+          <p>Між полицями з овочами ходить молода пара. Вони щось обирають, тихо перемовляються, сміються, показують одне одному товар. Схоже, вони студенти, і ці покупки для них — спільне господарство та початок їхньої власної історії, а не рутина. Цінник вони, здається, розглядають із цікавістю й навіть із грою: порівнюють, що дешевше, і разом вирішують. Для них вибір продуктів — це маленьке «ми», а ціна — частина цієї гри.</p>
+
+          <div class="scene"><span class="scene__n">04</span><span class="scene__t">Пенсіонери</span></div>
+          <p>Окремо стоять пенсіонери. Біля полиці з крупами я помітила літню жінку, яка довго тримає пачку й вдивляється в цінник. Думаю, вона звіряє його з іншою, дешевшою. Схоже, такі покупці беруть небагато, але обирають уважно: перевіряють акційні позначки, перераховують у голові, іноді кладуть товар назад. Для них цінник — це не фон і не гра, а важливе рішення.</p>
+
+          <div class="scene"><span class="scene__n">05</span><span class="scene__t">Офісні працівники</span></div>
+          <p>Трапляються й поодинокі жінки та чоловіки в офісному одязі. Вони, схоже, заїхали після роботи по найнеобхідніше й одразу поїдуть до родини. У кошиках речі «для дому»: молоко, фрукти, щось до чаю. Цінники вони проглядають побіжно: швидко, мабуть, оцінюють, «нормально чи ні», і йдуть далі.</p>
+
+          <div class="cast" aria-label="Хто як дивиться на цінник">
+            <div class="cast__item"><b>Робітники</b><span>ціна — не новина</span></div>
+            <div class="cast__item"><b>Мама</b><span>ціна — друге питання</span></div>
+            <div class="cast__item"><b>Пара</b><span>ціна — частина гри</span></div>
+            <div class="cast__item"><b>Пенсіонери</b><span>ціна — важливе рішення</span></div>
+            <div class="cast__item"><b>Офіс</b><span>ціна — «нормально чи ні»</span></div>
+          </div>
+
+          <div class="share share--row" data-share="#reportage" data-title="Ціна на життя — репортаж"></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ INTERVIEW ============ -->
+    <section class="section section--interview" id="interview" aria-labelledby="interview-title">
+      <div class="container">
+        <div class="interview">
+          <header class="art-head art-head--light reveal">
+            <span class="rubric rubric--interview">Інтерв'ю</span>
+            <h2 class="art-head__title" id="interview-title">Макс Хвесик: актор з України, який будує свій шлях у Варшаві</h2>
+            <p class="art-head__lead">Відеоінтерв'ю з українським актором Максом Хвесиком, який будує свій професійний шлях у Польщі.</p>
+            <div class="byline">
+              <span>Розмовляла Олександра Лук'янова</span><span class="dot"></span><span>Відео · YouTube</span>
+            </div>
+            <a class="btn btn--light" href="https://youtu.be/KWkvPKc0Wjc?si=NuMZdoxR1VHuhSmj" target="_blank" rel="noopener">Дивитися на YouTube <span aria-hidden="true">↗</span></a>
+          </header>
+
+          <div class="video reveal">
+            <button class="video__facade" data-video="KWkvPKc0Wjc" aria-label="Відтворити інтерв'ю з Максом Хвесиком">
+              <img src="https://i.ytimg.com/vi/KWkvPKc0Wjc/hqdefault.jpg" alt="Кадр з інтерв'ю з Максом Хвесиком" loading="lazy">
+              <span class="video__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="logo logo--light" href="#top"><span class="logo__mark">Р</span><span class="logo__text">Ракурс</span></a>
+        <p class="footer__about">Мультимедійний проєкт у рубриках: інфографіка, аналітика, репортаж, інтерв'ю. Автор — Олександра Лук'янова.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Рубрики у підвалі">
+        <a href="#infographic">Інфографіка</a>
+        <a href="#analytics">Аналітична стаття</a>
+        <a href="#reportage">Репортаж</a>
+        <a href="#interview">Інтерв'ю</a>
+      </nav>
+      <p class="footer__copy">© 2026 Олександра Лук'янова. Під час використання матеріалів посилання на джерело обов'язкове.</p>
+    </div>
+  </footer>
+
+  <a class="to-top" href="#top" aria-label="Нагору">↑</a>
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
